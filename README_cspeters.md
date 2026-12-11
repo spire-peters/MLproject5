@@ -10,4 +10,5 @@ In addition to the packages used in *Project 5 Demo Code LSTM - Student.ipynb*, 
 - *matplotlib.gridspec Gridspec*
 - *pytextable*
 - *keras.layers Reshape*
+  
 The only one potentially requiring installation is *pytextable*, but its installation is handled by the first block "Dependency Handling," so no action is required of the user.
